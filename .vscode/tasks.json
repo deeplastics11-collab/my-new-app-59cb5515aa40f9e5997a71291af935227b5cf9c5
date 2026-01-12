@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Expo Start (Clean)",
+			"type": "shell",
+			"command": "npx expo start --clear",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
